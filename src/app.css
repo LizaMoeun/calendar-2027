@@ -1,0 +1,24 @@
+:root {
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --ink: #3b2a2a;
+  --paper: #fffaf0;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
