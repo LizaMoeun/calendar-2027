@@ -1,0 +1,95 @@
+/* 2027 calendar monthly themes. Usage: <body data-month="dec"> (jan to dec).
+   Roles: --bg 60% | --card 30% | --accent + --pop 10%.
+   Canva fonts are not on Google Fonts, so each heading uses the Yuji Mai fallback
+   until a font license is checked (see the Parking lot in the Handoff).
+   Optional per month: --heading (heading color) and --on-pop (text on --pop).
+   Sticker-only colors (soft, blush, sky, cerise, warm, thistle, red, green, rose,
+   sticker-pink, sticker-blue) are for art and decoration. Never use them for text;
+   a test enforces this. */
+
+:root {
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --ink: #3b2a2a;
+  --paper: #fffaf0;
+  --radius: 18px;
+  --border-w: 2.5px;
+}
+
+[data-month="jan"] {
+  --bg: #dde4fb;  --card: #b9c7f8;  --border: #0d21a5;
+  --accent: #0d21a5;  --pop: #d1d067;
+  --font-heading: "Yuji Mai", cursive;
+}
+[data-month="feb"] {
+  --bg: #f7dcd4;  --card: #fbeeea;  --border: #bd372e;
+  --accent: #b40301;  --pop: #739aa0;
+  --soft: #a5b6ad;  --blush: #da8f7b;
+  --on-pop: #231818;
+  --font-heading: "Yuji Mai", cursive;
+}
+[data-month="mar"] {
+  --bg: #efe6fa;  --card: #ffe9a8;  --border: #7758a5;
+  --accent: #7758a5;  --pop: #f6c75c;
+  --soft: #ffafeb;  --sky: #66a5ed;  --cerise: #d8358c;
+  --font-heading: "Yuji Mai", cursive;
+}
+[data-month="apr"] {
+  --bg: #dbe9f3;  --card: #b9c2d8;  --border: #5c799d;
+  --accent: #306289;  --pop: #e2b8ad;
+  --soft: #7caecd;
+  --font-heading: "Yuji Mai", cursive;
+}
+[data-month="may"] {
+  --bg: #d1efbd;  --card: #efccea;  --border: #89d385;
+  --accent: #4a9d4f;  --pop: #a1a3f7;
+  --sky: #4cd1f0;
+  --font-heading: "Crafty Girls", cursive;
+}
+[data-month="jun"] {
+  --bg: #e1ea9c;  --card: #f8dce6;  --border: #a3b34b;
+  --accent: #e9a9c0;  --pop: #cbd77c;
+  --sky: #dce9ec;
+  --heading: #8c3a58;
+  --font-heading: "Crafty Girls", cursive;
+}
+[data-month="jul"] {
+  --bg: #cdddda;  --card: #fbe29d;  --border: #775537;
+  --accent: #775537;  --pop: #f1f1f1;
+  --font-heading: "Crafty Girls", cursive;
+}
+[data-month="aug"] {
+  --bg: #efd2b7;  --card: #f5c735;  --border: #77171e;
+  --accent: #cf5518;  --pop: #d03d56;
+  --warm: #d78a24;
+  --on-pop: #ffffff;
+  --font-heading: "Glass Antiqua", serif;
+}
+[data-month="sep"] {
+  --bg: #e3efcc;  --card: #adcb75;  --border: #10b163;
+  --accent: #0a7a45;  --pop: #e7d06a;
+  --sticker-pink: #e36d9b;  --sticker-blue: #2b4789;
+  --font-heading: "Crafty Girls", cursive;
+}
+[data-month="oct"] {
+  --bg: #1e1433;  --card: #2d2150;  --border: #4c57a9;
+  --accent: #ffad33;  --pop: #66974a;
+  --thistle: #bcb3d8;  --red: #cc1400;
+  --on-pop: #1e1433;
+  --ink: #f6eeff;
+  --paper: #2a1d49;
+  --font-heading: "Yuji Mai", cursive;
+}
+[data-month="nov"] {
+  --bg: #e9d4ae;  --card: #c98585;  --border: #6b1010;
+  --accent: #8c0a1a;  --pop: #91955e;
+  --rose: #b56a6a; /* exact swatch; --card is the lighter tint for text */
+  --on-pop: #231818;
+  --font-heading: "Glass Antiqua", Georgia, serif;
+}
+[data-month="dec"] {
+  --bg: #fff1c9;  --card: #ffe6a2;  --border: #355238;
+  --accent: #800603;  --pop: #d23530;
+  --green: #355238;
+  --on-pop: #ffffff;
+  --font-heading: "Yuji Mai", cursive;
+}
